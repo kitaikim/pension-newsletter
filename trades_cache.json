@@ -3,17 +3,21 @@
     {
       "corp_name": "파라다이스",
       "date": "2026.12.09",
-      "days_since": 1,
+      "days_since": 2,
       "direction": "매도",
       "prev_ratio": 10.01,
       "curr_ratio": 9.87,
       "qty_change": -132337.0,
       "price": 9860,
-      "current_price": 9800,
-      "since_return": -0.6085192697768762,
+      "current_price": 9610,
+      "since_return": -2.535496957403651,
       "total_amount": 1304842820.0,
-      "foreign_net": 5620,
+      "foreign_net": 2677,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": -541
+        },
         {
           "date": "1209",
           "net": 1886
@@ -29,31 +33,27 @@
         {
           "date": "1204",
           "net": -230
-        },
-        {
-          "date": "1203",
-          "net": 2402
         }
       ],
-      "frgn_streak": 3,
-      "org_net": -2706,
-      "prsn_net": -2941,
-      "scrt_net": 651,
+      "frgn_streak": -1,
+      "org_net": -1128,
+      "prsn_net": -1586,
+      "scrt_net": 644,
       "tech": {
-        "current_price": 9800,
-        "rsi": 47.2,
+        "current_price": 9610,
+        "rsi": 43.7,
         "ma20_above": false,
         "ma200_above": false,
-        "ma200_gap_pct": -23.0,
-        "week52_pos": 4.4,
+        "ma200_gap_pct": -24.2,
+        "week52_pos": 2.9,
         "week52_low": 9260,
         "week52_high": 21400,
-        "rs_vs_kospi": -100.3,
-        "atr": 579,
-        "atr_stop": 8642,
+        "rs_vs_kospi": -89.2,
+        "atr": 556,
+        "atr_stop": 8498,
         "obv_divergence": "bullish",
         "bb_squeeze": false,
-        "vol_annual": 56.3,
+        "vol_annual": 56.0,
         "vol_spike_ratio": 0.3
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000199"
@@ -61,17 +61,21 @@
     {
       "corp_name": "LIG디펜스앤에어로스페이스",
       "date": "2026.12.09",
-      "days_since": 1,
+      "days_since": 2,
       "direction": "매수",
       "prev_ratio": 0.0,
       "curr_ratio": 10.01,
       "qty_change": 2201857.0,
       "price": 412500,
-      "current_price": 425000,
-      "since_return": 3.0303030303030303,
+      "current_price": 416500,
+      "since_return": 0.9696969696969697,
       "total_amount": 908266012500.0,
-      "foreign_net": 26767,
+      "foreign_net": 16082,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": -1269
+        },
         {
           "date": "1209",
           "net": 4110
@@ -87,31 +91,27 @@
         {
           "date": "1204",
           "net": 6950
-        },
-        {
-          "date": "1203",
-          "net": 9416
         }
       ],
-      "frgn_streak": 5,
-      "org_net": 67736,
-      "prsn_net": -94666,
-      "scrt_net": 73061,
+      "frgn_streak": -1,
+      "org_net": 13080,
+      "prsn_net": -29431,
+      "scrt_net": 27296,
       "tech": {
-        "current_price": 425000,
-        "rsi": 51.6,
+        "current_price": 416500,
+        "rsi": 48.7,
         "ma20_above": true,
         "ma200_above": false,
-        "ma200_gap_pct": -38.3,
-        "week52_pos": 18.2,
+        "ma200_gap_pct": -39.5,
+        "week52_pos": 17.0,
         "week52_low": 292500,
         "week52_high": 1020000,
-        "rs_vs_kospi": -39.2,
-        "atr": 32464,
-        "atr_stop": 360072,
+        "rs_vs_kospi": -27.7,
+        "atr": 31431,
+        "atr_stop": 353638,
         "obv_divergence": null,
         "bb_squeeze": false,
-        "vol_annual": 95.5,
+        "vol_annual": 95.4,
         "vol_spike_ratio": 0.6
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000198"
@@ -119,17 +119,21 @@
     {
       "corp_name": "두산",
       "date": "2026.12.09",
-      "days_since": 1,
+      "days_since": 2,
       "direction": "매수",
       "prev_ratio": 0.0,
       "curr_ratio": 7.85,
       "qty_change": 1453874.0,
       "price": 624000,
-      "current_price": 644000,
-      "since_return": 3.205128205128205,
+      "current_price": 612000,
+      "since_return": -1.9230769230769231,
       "total_amount": 907217376000.0,
-      "foreign_net": 4755,
+      "foreign_net": 1246,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": -7218
+        },
         {
           "date": "1209",
           "net": 2346
@@ -145,28 +149,24 @@
         {
           "date": "1204",
           "net": 1347
-        },
-        {
-          "date": "1203",
-          "net": -3709
         }
       ],
-      "frgn_streak": 2,
-      "org_net": -2236,
-      "prsn_net": -1644,
-      "scrt_net": -9551,
+      "frgn_streak": -1,
+      "org_net": -15222,
+      "prsn_net": 13704,
+      "scrt_net": -6307,
       "tech": {
-        "current_price": 644000,
-        "rsi": 44.7,
+        "current_price": 612000,
+        "rsi": 40.9,
         "ma20_above": true,
         "ma200_above": false,
-        "ma200_gap_pct": -47.4,
-        "week52_pos": 7.5,
+        "ma200_gap_pct": -49.9,
+        "week52_pos": 5.6,
         "week52_low": 517000,
         "week52_high": 2203000,
-        "rs_vs_kospi": -77.3,
-        "atr": 72050,
-        "atr_stop": 499900,
+        "rs_vs_kospi": -70.1,
+        "atr": 70761,
+        "atr_stop": 470478,
         "obv_divergence": null,
         "bb_squeeze": false,
         "vol_annual": 100.0,
@@ -177,17 +177,21 @@
     {
       "corp_name": "NC",
       "date": "2026.12.09",
-      "days_since": 1,
+      "days_since": 2,
       "direction": "매도",
       "prev_ratio": 10.03,
       "curr_ratio": 10.0,
       "qty_change": -7070.0,
       "price": 186400,
-      "current_price": 190800,
-      "since_return": 2.3605150214592276,
+      "current_price": 186500,
+      "since_return": 0.0536480686695279,
       "total_amount": 1317848000.0,
-      "foreign_net": 10067,
+      "foreign_net": 12063,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": 3275
+        },
         {
           "date": "1209",
           "net": 1710
@@ -203,28 +207,24 @@
         {
           "date": "1204",
           "net": 1543
-        },
-        {
-          "date": "1203",
-          "net": 1279
         }
       ],
       "frgn_streak": 5,
-      "org_net": -11135,
-      "prsn_net": 1209,
-      "scrt_net": 4964,
+      "org_net": -9698,
+      "prsn_net": -2227,
+      "scrt_net": 565,
       "tech": {
-        "current_price": 190800,
-        "rsi": 51.1,
+        "current_price": 186500,
+        "rsi": 47.2,
         "ma20_above": true,
         "ma200_above": false,
-        "ma200_gap_pct": -16.9,
-        "week52_pos": 12.9,
+        "ma200_gap_pct": -18.7,
+        "week52_pos": 10.4,
         "week52_low": 169000,
         "week52_high": 338000,
-        "rs_vs_kospi": -60.7,
-        "atr": 8529,
-        "atr_stop": 173742,
+        "rs_vs_kospi": -52.7,
+        "atr": 8520,
+        "atr_stop": 169460,
         "obv_divergence": null,
         "bb_squeeze": true,
         "vol_annual": 56.9,
@@ -235,17 +235,21 @@
     {
       "corp_name": "현대해상",
       "date": "2026.12.09",
-      "days_since": 1,
+      "days_since": 2,
       "direction": "매도",
       "prev_ratio": 12.370000000000001,
       "curr_ratio": 9.96,
       "qty_change": -2054555.0,
       "price": 39200,
-      "current_price": 39000,
-      "since_return": -0.5102040816326531,
+      "current_price": 37050,
+      "since_return": -5.48469387755102,
       "total_amount": 80538556000.0,
-      "foreign_net": 20001,
+      "foreign_net": 20732,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": 5164
+        },
         {
           "date": "1209",
           "net": 4453
@@ -261,31 +265,27 @@
         {
           "date": "1204",
           "net": 5373
-        },
-        {
-          "date": "1203",
-          "net": 4433
         }
       ],
       "frgn_streak": 5,
-      "org_net": -15792,
-      "prsn_net": -4157,
-      "scrt_net": -2616,
+      "org_net": -15955,
+      "prsn_net": -4674,
+      "scrt_net": -4811,
       "tech": {
-        "current_price": 39000,
-        "rsi": 52.1,
+        "current_price": 37050,
+        "rsi": 44.2,
         "ma20_above": true,
-        "ma200_above": true,
-        "ma200_gap_pct": 1.9,
-        "week52_pos": 46.4,
+        "ma200_above": false,
+        "ma200_gap_pct": -3.2,
+        "week52_pos": 39.2,
         "week52_low": 26450,
         "week52_high": 53500,
-        "rs_vs_kospi": -24.7,
-        "atr": 1691,
-        "atr_stop": 35618,
-        "obv_divergence": null,
+        "rs_vs_kospi": -20.3,
+        "atr": 1770,
+        "atr_stop": 33510,
+        "obv_divergence": "bullish",
         "bb_squeeze": false,
-        "vol_annual": 51.7,
+        "vol_annual": 52.0,
         "vol_spike_ratio": 1.0
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000010"
@@ -293,17 +293,21 @@
     {
       "corp_name": "대덕전자",
       "date": "2026.12.09",
-      "days_since": 1,
+      "days_since": 2,
       "direction": "매수",
       "prev_ratio": 0.0,
       "curr_ratio": 9.69,
       "qty_change": 4990607.0,
       "price": 86900,
-      "current_price": 90100,
-      "since_return": 3.6823935558112773,
+      "current_price": 86900,
+      "since_return": 0.0,
       "total_amount": 433683748300.0,
-      "foreign_net": -6550,
+      "foreign_net": -127251,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": -112378
+        },
         {
           "date": "1209",
           "net": -9344
@@ -319,31 +323,27 @@
         {
           "date": "1204",
           "net": 5562
-        },
-        {
-          "date": "1203",
-          "net": 8323
         }
       ],
-      "frgn_streak": -3,
-      "org_net": 41136,
-      "prsn_net": -33763,
-      "scrt_net": -2334,
+      "frgn_streak": -4,
+      "org_net": 142492,
+      "prsn_net": -13871,
+      "scrt_net": 5922,
       "tech": {
-        "current_price": 90100,
-        "rsi": 48.1,
+        "current_price": 86900,
+        "rsi": 45.3,
         "ma20_above": true,
         "ma200_above": false,
-        "ma200_gap_pct": -17.5,
-        "week52_pos": 32.3,
+        "ma200_gap_pct": -20.5,
+        "week52_pos": 30.2,
         "week52_low": 42000,
         "week52_high": 190900,
-        "rs_vs_kospi": 31.9,
-        "atr": 9624,
-        "atr_stop": 70852,
-        "obv_divergence": "bullish",
+        "rs_vs_kospi": 41.0,
+        "atr": 9565,
+        "atr_stop": 67770,
+        "obv_divergence": null,
         "bb_squeeze": true,
-        "vol_annual": 107.8,
+        "vol_annual": 107.9,
         "vol_spike_ratio": 0.7
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000009"
@@ -351,17 +351,21 @@
     {
       "corp_name": "현대엘리베이터",
       "date": "2026.12.02",
-      "days_since": 8,
+      "days_since": 9,
       "direction": "매도",
       "prev_ratio": 10.190000000000001,
       "curr_ratio": 9.98,
       "qty_change": -78829.0,
       "price": 64900,
-      "current_price": 70400,
-      "since_return": 8.47457627118644,
+      "current_price": 73000,
+      "since_return": 12.480739599383666,
       "total_amount": 5116002100.0,
-      "foreign_net": 7480,
+      "foreign_net": 1306,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": -3412
+        },
         {
           "date": "1209",
           "net": 2507
@@ -377,31 +381,27 @@
         {
           "date": "1204",
           "net": -42
-        },
-        {
-          "date": "1203",
-          "net": 2762
         }
       ],
-      "frgn_streak": 3,
-      "org_net": -840,
-      "prsn_net": -6497,
-      "scrt_net": 232,
+      "frgn_streak": -1,
+      "org_net": 2846,
+      "prsn_net": -3955,
+      "scrt_net": 510,
       "tech": {
-        "current_price": 70400,
-        "rsi": 62.4,
+        "current_price": 73000,
+        "rsi": 66.0,
         "ma20_above": true,
         "ma200_above": false,
-        "ma200_gap_pct": -10.0,
-        "week52_pos": 20.3,
+        "ma200_gap_pct": -6.4,
+        "week52_pos": 25.3,
         "week52_low": 59900,
         "week52_high": 111700,
-        "rs_vs_kospi": -74.4,
-        "atr": 2256,
-        "atr_stop": 65888,
+        "rs_vs_kospi": -58.3,
+        "atr": 2431,
+        "atr_stop": 68138,
         "obv_divergence": null,
         "bb_squeeze": false,
-        "vol_annual": 37.9,
+        "vol_annual": 38.1,
         "vol_spike_ratio": 0.7
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000405"
@@ -409,17 +409,21 @@
     {
       "corp_name": "현대제철",
       "date": "2026.12.02",
-      "days_since": 8,
+      "days_since": 9,
       "direction": "매도",
       "prev_ratio": 10.0,
       "curr_ratio": 9.94,
       "qty_change": -87959.0,
       "price": 26650,
-      "current_price": 31250,
-      "since_return": 17.26078799249531,
+      "current_price": 29950,
+      "since_return": 12.382739212007504,
       "total_amount": 2344107350.0,
-      "foreign_net": 5676,
+      "foreign_net": 4437,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": 3023
+        },
         {
           "date": "1209",
           "net": -2491
@@ -435,31 +439,27 @@
         {
           "date": "1204",
           "net": 59
-        },
-        {
-          "date": "1203",
-          "net": 4262
         }
       ],
-      "frgn_streak": -1,
-      "org_net": 23296,
-      "prsn_net": -28792,
-      "scrt_net": 4299,
+      "frgn_streak": 1,
+      "org_net": 23114,
+      "prsn_net": -27193,
+      "scrt_net": 2205,
       "tech": {
-        "current_price": 31250,
-        "rsi": 66.1,
+        "current_price": 29950,
+        "rsi": 55.6,
         "ma20_above": true,
         "ma200_above": false,
-        "ma200_gap_pct": -4.4,
-        "week52_pos": 30.7,
+        "ma200_gap_pct": -8.3,
+        "week52_pos": 24.8,
         "week52_low": 24500,
         "week52_high": 46500,
-        "rs_vs_kospi": -50.7,
-        "atr": 1424,
-        "atr_stop": 28402,
+        "rs_vs_kospi": -43.6,
+        "atr": 1458,
+        "atr_stop": 27034,
         "obv_divergence": "bearish",
         "bb_squeeze": false,
-        "vol_annual": 67.3,
+        "vol_annual": 67.4,
         "vol_spike_ratio": 1.2
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000400"
@@ -467,17 +467,21 @@
     {
       "corp_name": "효성티앤씨",
       "date": "2026.12.02",
-      "days_since": 8,
+      "days_since": 9,
       "direction": "매수",
       "prev_ratio": 10.049999999999999,
       "curr_ratio": 10.62,
       "qty_change": 24559.0,
       "price": 266000,
-      "current_price": 266500,
-      "since_return": 0.18796992481203006,
+      "current_price": 265000,
+      "since_return": -0.37593984962406013,
       "total_amount": 6532694000.0,
-      "foreign_net": 2348,
+      "foreign_net": 3115,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": 1121
+        },
         {
           "date": "1209",
           "net": 242
@@ -493,28 +497,24 @@
         {
           "date": "1204",
           "net": -237
-        },
-        {
-          "date": "1203",
-          "net": 354
         }
       ],
-      "frgn_streak": 3,
-      "org_net": -2878,
-      "prsn_net": 214,
-      "scrt_net": 569,
+      "frgn_streak": 4,
+      "org_net": -4430,
+      "prsn_net": 670,
+      "scrt_net": 35,
       "tech": {
-        "current_price": 266500,
-        "rsi": 51.9,
-        "ma20_above": false,
+        "current_price": 265000,
+        "rsi": 48.1,
+        "ma20_above": true,
         "ma200_above": false,
-        "ma200_gap_pct": -22.0,
-        "week52_pos": 16.7,
+        "ma200_gap_pct": -22.2,
+        "week52_pos": 16.3,
         "week52_low": 212500,
         "week52_high": 535000,
-        "rs_vs_kospi": -33.5,
-        "atr": 13682,
-        "atr_stop": 239136,
+        "rs_vs_kospi": -24.4,
+        "atr": 13490,
+        "atr_stop": 238020,
         "obv_divergence": null,
         "bb_squeeze": false,
         "vol_annual": 70.4,
@@ -525,17 +525,21 @@
     {
       "corp_name": "삼양식품",
       "date": "2026.12.02",
-      "days_since": 8,
+      "days_since": 9,
       "direction": "매수",
       "prev_ratio": 11.37,
       "curr_ratio": 11.5,
       "qty_change": 9658.0,
       "price": 1286000,
-      "current_price": 1244000,
-      "since_return": -3.265940902021773,
+      "current_price": 1228000,
+      "since_return": -4.5101088646967336,
       "total_amount": 12420188000.0,
-      "foreign_net": 36905,
+      "foreign_net": 22302,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": -5505
+        },
         {
           "date": "1209",
           "net": 9805
@@ -551,31 +555,27 @@
         {
           "date": "1204",
           "net": 7898
-        },
-        {
-          "date": "1203",
-          "net": 9098
         }
       ],
-      "frgn_streak": 1,
-      "org_net": -69786,
-      "prsn_net": 32602,
-      "scrt_net": 1554,
+      "frgn_streak": -1,
+      "org_net": -19563,
+      "prsn_net": -2964,
+      "scrt_net": 10609,
       "tech": {
-        "current_price": 1244000,
-        "rsi": 53.8,
+        "current_price": 1228000,
+        "rsi": 49.5,
         "ma20_above": false,
         "ma200_above": true,
-        "ma200_gap_pct": 1.5,
-        "week52_pos": 42.3,
+        "ma200_gap_pct": 0.2,
+        "week52_pos": 39.2,
         "week52_low": 1022000,
         "week52_high": 1547000,
-        "rs_vs_kospi": -62.2,
-        "atr": 58794,
-        "atr_stop": 1126412,
-        "obv_divergence": "bearish",
+        "rs_vs_kospi": -49.7,
+        "atr": 58309,
+        "atr_stop": 1111382,
+        "obv_divergence": null,
         "bb_squeeze": true,
-        "vol_annual": 52.1,
+        "vol_annual": 51.7,
         "vol_spike_ratio": 1.3
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000390"
@@ -583,17 +583,21 @@
     {
       "corp_name": "NHN",
       "date": "2026.12.01",
-      "days_since": 9,
+      "days_since": 10,
       "direction": "매수",
       "prev_ratio": 0.0,
       "curr_ratio": 10.04,
       "qty_change": 3245576.0,
       "price": 65600,
-      "current_price": 68100,
-      "since_return": 3.8109756097560976,
+      "current_price": 63300,
+      "since_return": -3.50609756097561,
       "total_amount": 212909785600.0,
-      "foreign_net": 1709,
+      "foreign_net": 500,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": -577
+        },
         {
           "date": "1209",
           "net": 1601
@@ -609,31 +613,27 @@
         {
           "date": "1204",
           "net": 1158
-        },
-        {
-          "date": "1203",
-          "net": 632
         }
       ],
-      "frgn_streak": 1,
-      "org_net": 5238,
-      "prsn_net": -6588,
-      "scrt_net": 380,
+      "frgn_streak": -1,
+      "org_net": 7163,
+      "prsn_net": -7273,
+      "scrt_net": 332,
       "tech": {
-        "current_price": 68100,
-        "rsi": 61.9,
+        "current_price": 63300,
+        "rsi": 55.9,
         "ma20_above": true,
         "ma200_above": true,
-        "ma200_gap_pct": 42.3,
-        "week52_pos": 76.5,
+        "ma200_gap_pct": 32.0,
+        "week52_pos": 67.2,
         "week52_low": 28450,
         "week52_high": 80300,
-        "rs_vs_kospi": 49.5,
-        "atr": 6458,
-        "atr_stop": 55184,
-        "obv_divergence": null,
+        "rs_vs_kospi": 46.5,
+        "atr": 6383,
+        "atr_stop": 50534,
+        "obv_divergence": "bullish",
         "bb_squeeze": false,
-        "vol_annual": 93.6,
+        "vol_annual": 93.9,
         "vol_spike_ratio": 1.1
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000089"
@@ -641,17 +641,21 @@
     {
       "corp_name": "SNT모티브",
       "date": "2026.11.25",
-      "days_since": 15,
+      "days_since": 16,
       "direction": "매도",
       "prev_ratio": 10.0,
       "curr_ratio": 9.99,
       "qty_change": -1846.0,
       "price": 25150,
-      "current_price": 26750,
-      "since_return": 6.36182902584493,
+      "current_price": 26950,
+      "since_return": 7.157057654075547,
       "total_amount": 46426900.0,
-      "foreign_net": -718,
+      "foreign_net": -1027,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": -81
+        },
         {
           "date": "1209",
           "net": -285
@@ -667,31 +671,27 @@
         {
           "date": "1204",
           "net": -313
-        },
-        {
-          "date": "1203",
-          "net": 228
         }
       ],
-      "frgn_streak": -4,
-      "org_net": 2122,
-      "prsn_net": -1462,
-      "scrt_net": 2427,
+      "frgn_streak": -5,
+      "org_net": 2046,
+      "prsn_net": -1058,
+      "scrt_net": 2279,
       "tech": {
-        "current_price": 26750,
-        "rsi": 62.9,
+        "current_price": 26950,
+        "rsi": 66.2,
         "ma20_above": true,
         "ma200_above": false,
-        "ma200_gap_pct": -7.2,
-        "week52_pos": 21.8,
+        "ma200_gap_pct": -6.4,
+        "week52_pos": 23.1,
         "week52_low": 23200,
         "week52_high": 39450,
-        "rs_vs_kospi": -67.2,
-        "atr": 1121,
-        "atr_stop": 24508,
+        "rs_vs_kospi": -58.5,
+        "atr": 1130,
+        "atr_stop": 24690,
         "obv_divergence": null,
-        "bb_squeeze": false,
-        "vol_annual": 46.6,
+        "bb_squeeze": true,
+        "vol_annual": 46.5,
         "vol_spike_ratio": 0.5
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000255"
@@ -699,17 +699,21 @@
     {
       "corp_name": "키움증권",
       "date": "2026.11.19",
-      "days_since": 21,
+      "days_since": 22,
       "direction": "매수",
       "prev_ratio": 0.0,
       "curr_ratio": 10.03,
       "qty_change": 2629689.0,
       "price": 197100,
-      "current_price": 241000,
-      "since_return": 22.272957889396245,
+      "current_price": 231000,
+      "since_return": 17.19939117199391,
       "total_amount": 518311701900.0,
-      "foreign_net": -15168,
+      "foreign_net": -9586,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": -8581
+        },
         {
           "date": "1209",
           "net": -5773
@@ -725,31 +729,27 @@
         {
           "date": "1204",
           "net": 2551
-        },
-        {
-          "date": "1203",
-          "net": -14163
         }
       ],
-      "frgn_streak": -2,
-      "org_net": 14736,
-      "prsn_net": 453,
-      "scrt_net": 8131,
+      "frgn_streak": -3,
+      "org_net": 10645,
+      "prsn_net": -1772,
+      "scrt_net": 1019,
       "tech": {
-        "current_price": 241000,
-        "rsi": 58.6,
+        "current_price": 231000,
+        "rsi": 54.6,
         "ma20_above": true,
         "ma200_above": false,
-        "ma200_gap_pct": -26.3,
-        "week52_pos": 19.0,
+        "ma200_gap_pct": -29.1,
+        "week52_pos": 15.8,
         "week52_low": 181400,
         "week52_high": 495500,
-        "rs_vs_kospi": -65.6,
-        "atr": 13543,
-        "atr_stop": 213914,
+        "rs_vs_kospi": -58.8,
+        "atr": 13790,
+        "atr_stop": 203420,
         "obv_divergence": null,
         "bb_squeeze": false,
-        "vol_annual": 72.2,
+        "vol_annual": 72.3,
         "vol_spike_ratio": 0.7
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119000279"
@@ -757,17 +757,21 @@
     {
       "corp_name": "빙그레",
       "date": "2026.11.16",
-      "days_since": 24,
+      "days_since": 25,
       "direction": "매도",
       "prev_ratio": 10.020000000000001,
       "curr_ratio": 9.97,
       "qty_change": -3966.0,
       "price": 75400,
-      "current_price": 82900,
-      "since_return": 9.946949602122016,
+      "current_price": 81600,
+      "since_return": 8.222811671087534,
       "total_amount": 299036400.0,
-      "foreign_net": 1335,
+      "foreign_net": 1889,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": 668
+        },
         {
           "date": "1209",
           "net": -161
@@ -783,28 +787,24 @@
         {
           "date": "1204",
           "net": 637
-        },
-        {
-          "date": "1203",
-          "net": 114
         }
       ],
-      "frgn_streak": -1,
-      "org_net": 1821,
-      "prsn_net": -3112,
-      "scrt_net": -31,
+      "frgn_streak": 1,
+      "org_net": 1535,
+      "prsn_net": -3379,
+      "scrt_net": -121,
       "tech": {
-        "current_price": 82900,
-        "rsi": 61.9,
+        "current_price": 81600,
+        "rsi": 57.3,
         "ma20_above": true,
         "ma200_above": true,
-        "ma200_gap_pct": 8.9,
-        "week52_pos": 64.8,
+        "ma200_gap_pct": 7.2,
+        "week52_pos": 60.8,
         "week52_low": 61900,
         "week52_high": 94300,
-        "rs_vs_kospi": -40.2,
-        "atr": 3263,
-        "atr_stop": 76374,
+        "rs_vs_kospi": -30.8,
+        "atr": 3265,
+        "atr_stop": 75070,
         "obv_divergence": null,
         "bb_squeeze": false,
         "vol_annual": 42.6,
@@ -815,17 +815,21 @@
     {
       "corp_name": "한전기술",
       "date": "2026.11.16",
-      "days_since": 24,
+      "days_since": 25,
       "direction": "매도",
       "prev_ratio": 10.83,
       "curr_ratio": 9.99,
       "qty_change": -321624.0,
       "price": 68400,
-      "current_price": 76600,
-      "since_return": 11.988304093567251,
+      "current_price": 73400,
+      "since_return": 7.309941520467836,
       "total_amount": 21999081600.0,
-      "foreign_net": -3364,
+      "foreign_net": -3143,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": -1816
+        },
         {
           "date": "1209",
           "net": 1273
@@ -841,31 +845,27 @@
         {
           "date": "1204",
           "net": -3647
-        },
-        {
-          "date": "1203",
-          "net": -2037
         }
       ],
-      "frgn_streak": 3,
-      "org_net": 4186,
-      "prsn_net": -633,
-      "scrt_net": -1062,
+      "frgn_streak": -1,
+      "org_net": 383,
+      "prsn_net": 2939,
+      "scrt_net": -1665,
       "tech": {
-        "current_price": 76600,
-        "rsi": 51.4,
+        "current_price": 73400,
+        "rsi": 44.5,
         "ma20_above": true,
         "ma200_above": false,
-        "ma200_gap_pct": -38.0,
-        "week52_pos": 13.1,
+        "ma200_gap_pct": -40.4,
+        "week52_pos": 10.7,
         "week52_low": 58800,
         "week52_high": 194800,
-        "rs_vs_kospi": -69.2,
-        "atr": 4954,
-        "atr_stop": 66692,
-        "obv_divergence": null,
+        "rs_vs_kospi": -60.5,
+        "atr": 4965,
+        "atr_stop": 63470,
+        "obv_divergence": "bearish",
         "bb_squeeze": false,
-        "vol_annual": 87.4,
+        "vol_annual": 87.5,
         "vol_spike_ratio": 1.1
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001788"
@@ -873,17 +873,21 @@
     {
       "corp_name": "팬오션",
       "date": "2026.11.10",
-      "days_since": 30,
+      "days_since": 31,
       "direction": "매도",
       "prev_ratio": 10.05,
       "curr_ratio": 9.97,
       "qty_change": -400971.0,
       "price": 5020,
-      "current_price": 5750,
-      "since_return": 14.54183266932271,
+      "current_price": 5510,
+      "since_return": 9.760956175298805,
       "total_amount": 2012874420.0,
-      "foreign_net": 2712,
+      "foreign_net": 5350,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": 2577
+        },
         {
           "date": "1209",
           "net": 302
@@ -899,28 +903,24 @@
         {
           "date": "1204",
           "net": 437
-        },
-        {
-          "date": "1203",
-          "net": -61
         }
       ],
-      "frgn_streak": 4,
-      "org_net": 4708,
-      "prsn_net": -7372,
-      "scrt_net": 263,
+      "frgn_streak": 5,
+      "org_net": 1530,
+      "prsn_net": -6991,
+      "scrt_net": -1165,
       "tech": {
-        "current_price": 5750,
-        "rsi": 58.6,
+        "current_price": 5510,
+        "rsi": 50.8,
         "ma20_above": true,
         "ma200_above": true,
-        "ma200_gap_pct": 4.9,
-        "week52_pos": 56.9,
+        "ma200_gap_pct": 0.5,
+        "week52_pos": 49.9,
         "week52_low": 3795,
         "week52_high": 7230,
-        "rs_vs_kospi": -8.7,
-        "atr": 253,
-        "atr_stop": 5244,
+        "rs_vs_kospi": -16.1,
+        "atr": 260,
+        "atr_stop": 4990,
         "obv_divergence": null,
         "bb_squeeze": false,
         "vol_annual": 60.3,
@@ -931,17 +931,21 @@
     {
       "corp_name": "대한항공",
       "date": "2026.11.10",
-      "days_since": 30,
+      "days_since": 31,
       "direction": "매수",
       "prev_ratio": 0.0,
       "curr_ratio": 10.06,
       "qty_change": 37168499.0,
       "price": 32600,
-      "current_price": 31650,
-      "since_return": -2.9141104294478524,
+      "current_price": 32100,
+      "since_return": -1.5337423312883436,
       "total_amount": 1211693067400.0,
-      "foreign_net": 16480,
+      "foreign_net": 22053,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": 8891
+        },
         {
           "date": "1209",
           "net": -3632
@@ -957,28 +961,24 @@
         {
           "date": "1204",
           "net": 6139
-        },
-        {
-          "date": "1203",
-          "net": 3318
         }
       ],
-      "frgn_streak": -2,
-      "org_net": 6034,
-      "prsn_net": -22555,
-      "scrt_net": -1905,
+      "frgn_streak": 1,
+      "org_net": 3521,
+      "prsn_net": -25660,
+      "scrt_net": -12501,
       "tech": {
-        "current_price": 31650,
-        "rsi": 61.0,
+        "current_price": 32100,
+        "rsi": 60.0,
         "ma20_above": true,
         "ma200_above": true,
-        "ma200_gap_pct": 16.0,
-        "week52_pos": 90.9,
+        "ma200_gap_pct": 17.6,
+        "week52_pos": 95.0,
         "week52_low": 21650,
         "week52_high": 32650,
-        "rs_vs_kospi": -10.5,
-        "atr": 1277,
-        "atr_stop": 29096,
+        "rs_vs_kospi": 3.3,
+        "atr": 1272,
+        "atr_stop": 29556,
         "obv_divergence": null,
         "bb_squeeze": true,
         "vol_annual": 50.9,
@@ -989,17 +989,21 @@
     {
       "corp_name": "현대로템",
       "date": "2026.11.02",
-      "days_since": 38,
+      "days_since": 39,
       "direction": "매도",
       "prev_ratio": 7.069999999999999,
       "curr_ratio": 6.06,
       "qty_change": -1110736.0,
       "price": 78700,
-      "current_price": 68500,
-      "since_return": -12.960609911054638,
+      "current_price": 68200,
+      "since_return": -13.341804320203304,
       "total_amount": 87414923200.0,
-      "foreign_net": -8770,
+      "foreign_net": -4849,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": -202
+        },
         {
           "date": "1209",
           "net": 33
@@ -1015,28 +1019,24 @@
         {
           "date": "1204",
           "net": -4198
-        },
-        {
-          "date": "1203",
-          "net": -4123
         }
       ],
-      "frgn_streak": 1,
-      "org_net": 6044,
-      "prsn_net": 3298,
-      "scrt_net": -1362,
+      "frgn_streak": -1,
+      "org_net": -7960,
+      "prsn_net": 12868,
+      "scrt_net": 1787,
       "tech": {
-        "current_price": 68500,
-        "rsi": 48.7,
+        "current_price": 68200,
+        "rsi": 45.7,
         "ma20_above": true,
         "ma200_above": false,
         "ma200_gap_pct": -56.1,
-        "week52_pos": 5.1,
+        "week52_pos": 5.0,
         "week52_low": 57700,
         "week52_high": 269000,
-        "rs_vs_kospi": -114.5,
-        "atr": 4324,
-        "atr_stop": 59852,
+        "rs_vs_kospi": -101.7,
+        "atr": 4251,
+        "atr_stop": 59698,
         "obv_divergence": null,
         "bb_squeeze": false,
         "vol_annual": 72.2,
@@ -1047,17 +1047,21 @@
     {
       "corp_name": "한화오션",
       "date": "2026.11.02",
-      "days_since": 38,
+      "days_since": 39,
       "direction": "매도",
       "prev_ratio": 6.66,
       "curr_ratio": 5.64,
       "qty_change": -3141824.0,
       "price": 55400,
-      "current_price": 52200,
-      "since_return": -5.776173285198556,
+      "current_price": 51000,
+      "since_return": -7.9422382671480145,
       "total_amount": 174057049600.0,
-      "foreign_net": -968,
+      "foreign_net": -50303,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": -49513
+        },
         {
           "date": "1209",
           "net": -4551
@@ -1073,28 +1077,24 @@
         {
           "date": "1204",
           "net": -126
-        },
-        {
-          "date": "1203",
-          "net": -178
         }
       ],
-      "frgn_streak": -1,
-      "org_net": 5374,
-      "prsn_net": -4307,
-      "scrt_net": 2729,
+      "frgn_streak": -2,
+      "org_net": 42919,
+      "prsn_net": 7419,
+      "scrt_net": 9966,
       "tech": {
-        "current_price": 52200,
-        "rsi": 59.2,
+        "current_price": 51000,
+        "rsi": 51.5,
         "ma20_above": true,
         "ma200_above": false,
-        "ma200_gap_pct": -45.3,
-        "week52_pos": 10.8,
+        "ma200_gap_pct": -46.3,
+        "week52_pos": 9.7,
         "week52_low": 40400,
         "week52_high": 149900,
-        "rs_vs_kospi": -104.9,
-        "atr": 2974,
-        "atr_stop": 46252,
+        "rs_vs_kospi": -93.9,
+        "atr": 2962,
+        "atr_stop": 45076,
         "obv_divergence": null,
         "bb_squeeze": false,
         "vol_annual": 73.2,
@@ -1105,17 +1105,21 @@
     {
       "corp_name": "유한양행",
       "date": "2026.11.02",
-      "days_since": 38,
+      "days_since": 39,
       "direction": "매수",
       "prev_ratio": 6.83,
       "curr_ratio": 7.94,
       "qty_change": 406969.0,
       "price": 76700,
-      "current_price": 79200,
-      "since_return": 3.259452411994785,
+      "current_price": 76800,
+      "since_return": 0.1303780964797914,
       "total_amount": 31214522300.0,
-      "foreign_net": 6221,
+      "foreign_net": 15986,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": 6426
+        },
         {
           "date": "1209",
           "net": 4734
@@ -1131,31 +1135,27 @@
         {
           "date": "1204",
           "net": -2652
-        },
-        {
-          "date": "1203",
-          "net": -3339
         }
       ],
-      "frgn_streak": 3,
-      "org_net": -13071,
-      "prsn_net": 6856,
-      "scrt_net": -1176,
+      "frgn_streak": 4,
+      "org_net": -10077,
+      "prsn_net": -5791,
+      "scrt_net": -2402,
       "tech": {
-        "current_price": 79200,
-        "rsi": 54.1,
+        "current_price": 76800,
+        "rsi": 44.9,
         "ma20_above": false,
         "ma200_above": false,
-        "ma200_gap_pct": -5.0,
-        "week52_pos": 23.1,
+        "ma200_gap_pct": -7.6,
+        "week52_pos": 19.4,
         "week52_low": 66400,
-        "week52_high": 121900,
-        "rs_vs_kospi": -89.7,
-        "atr": 2981,
-        "atr_stop": 73238,
-        "obv_divergence": "bullish",
+        "week52_high": 120000,
+        "rs_vs_kospi": -77.9,
+        "atr": 2982,
+        "atr_stop": 70836,
+        "obv_divergence": null,
         "bb_squeeze": true,
-        "vol_annual": 42.2,
+        "vol_annual": 42.3,
         "vol_spike_ratio": 0.6
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261102000287"
@@ -1163,17 +1163,21 @@
     {
       "corp_name": "LX인터내셔널",
       "date": "2026.10.30",
-      "days_since": 41,
+      "days_since": 42,
       "direction": "매도",
       "prev_ratio": 10.02,
       "curr_ratio": 9.98,
       "qty_change": -14911.0,
       "price": 39700,
-      "current_price": 35650,
-      "since_return": -10.201511335012595,
+      "current_price": 35200,
+      "since_return": -11.335012594458437,
       "total_amount": 591966700.0,
-      "foreign_net": 1105,
+      "foreign_net": -391,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": -123
+        },
         {
           "date": "1209",
           "net": -944
@@ -1189,28 +1193,24 @@
         {
           "date": "1204",
           "net": 834
-        },
-        {
-          "date": "1203",
-          "net": 1373
         }
       ],
-      "frgn_streak": -2,
-      "org_net": -577,
-      "prsn_net": -662,
-      "scrt_net": 1462,
+      "frgn_streak": -3,
+      "org_net": 591,
+      "prsn_net": -217,
+      "scrt_net": 1457,
       "tech": {
-        "current_price": 35650,
-        "rsi": 49.5,
+        "current_price": 35200,
+        "rsi": 45.5,
         "ma20_above": true,
         "ma200_above": false,
-        "ma200_gap_pct": -13.6,
-        "week52_pos": 17.1,
-        "week52_low": 31300,
+        "ma200_gap_pct": -14.6,
+        "week52_pos": 15.2,
+        "week52_low": 31350,
         "week52_high": 56700,
-        "rs_vs_kospi": -40.8,
-        "atr": 1341,
-        "atr_stop": 32968,
+        "rs_vs_kospi": -31.8,
+        "atr": 1338,
+        "atr_stop": 32524,
         "obv_divergence": "bearish",
         "bb_squeeze": false,
         "vol_annual": 47.6,
@@ -1221,17 +1221,21 @@
     {
       "corp_name": "현대건설",
       "date": "2026.10.30",
-      "days_since": 41,
+      "days_since": 42,
       "direction": "매도",
       "prev_ratio": 10.56,
       "curr_ratio": 9.93,
       "qty_change": -704459.0,
       "price": 82000,
-      "current_price": 80300,
-      "since_return": -2.073170731707317,
+      "current_price": 78800,
+      "since_return": -3.902439024390244,
       "total_amount": 57765638000.0,
-      "foreign_net": 6751,
+      "foreign_net": 5683,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": 2551
+        },
         {
           "date": "1209",
           "net": -3559
@@ -1247,31 +1251,27 @@
         {
           "date": "1204",
           "net": 5714
-        },
-        {
-          "date": "1203",
-          "net": 3619
         }
       ],
-      "frgn_streak": -1,
-      "org_net": 1456,
-      "prsn_net": -8693,
-      "scrt_net": -3054,
+      "frgn_streak": 1,
+      "org_net": -11271,
+      "prsn_net": 5524,
+      "scrt_net": -5864,
       "tech": {
-        "current_price": 80300,
-        "rsi": 52.4,
+        "current_price": 78800,
+        "rsi": 47.3,
         "ma20_above": true,
         "ma200_above": false,
-        "ma200_gap_pct": -34.9,
-        "week52_pos": 13.0,
-        "week52_low": 64100,
+        "ma200_gap_pct": -36.0,
+        "week52_pos": 11.2,
+        "week52_low": 65000,
         "week52_high": 188700,
-        "rs_vs_kospi": -29.4,
-        "atr": 5278,
-        "atr_stop": 69744,
+        "rs_vs_kospi": -22.4,
+        "atr": 5165,
+        "atr_stop": 68470,
         "obv_divergence": "bullish",
         "bb_squeeze": false,
-        "vol_annual": 89.2,
+        "vol_annual": 89.1,
         "vol_spike_ratio": 1.9
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030000359"
@@ -1279,17 +1279,21 @@
     {
       "corp_name": "S-Oil",
       "date": "2026.10.28",
-      "days_since": 43,
+      "days_since": 44,
       "direction": "매도",
       "prev_ratio": 9.88,
       "curr_ratio": 9.63,
       "qty_change": -288964.0,
       "price": 125300,
-      "current_price": 104000,
-      "since_return": -16.999201915403034,
+      "current_price": 100000,
+      "since_return": -20.191540303272145,
       "total_amount": 36207189200.0,
-      "foreign_net": 23506,
+      "foreign_net": 23327,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": 5465
+        },
         {
           "date": "1209",
           "net": 3893
@@ -1305,31 +1309,27 @@
         {
           "date": "1204",
           "net": 1771
-        },
-        {
-          "date": "1203",
-          "net": 5644
         }
       ],
       "frgn_streak": 5,
-      "org_net": -26051,
-      "prsn_net": 1263,
-      "scrt_net": 949,
+      "org_net": -24466,
+      "prsn_net": -54,
+      "scrt_net": -5331,
       "tech": {
-        "current_price": 104000,
-        "rsi": 43.5,
-        "ma20_above": true,
+        "current_price": 100000,
+        "rsi": 33.9,
+        "ma20_above": false,
         "ma200_above": false,
-        "ma200_gap_pct": -16.3,
-        "week52_pos": 28.1,
-        "week52_low": 77900,
+        "ma200_gap_pct": -19.5,
+        "week52_pos": 22.3,
+        "week52_low": 79700,
         "week52_high": 170800,
-        "rs_vs_kospi": -21.1,
-        "atr": 5037,
-        "atr_stop": 93926,
+        "rs_vs_kospi": -18.2,
+        "atr": 5120,
+        "atr_stop": 89760,
         "obv_divergence": "bullish",
         "bb_squeeze": true,
-        "vol_annual": 66.1,
+        "vol_annual": 66.2,
         "vol_spike_ratio": 1.2
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028000180"
@@ -1337,17 +1337,21 @@
     {
       "corp_name": "삼성E&A",
       "date": "2026.10.28",
-      "days_since": 43,
+      "days_since": 44,
       "direction": "매수",
       "prev_ratio": 0.0,
       "curr_ratio": 10.0,
       "qty_change": 19600844.0,
       "price": 63400,
-      "current_price": 66900,
-      "since_return": 5.520504731861198,
+      "current_price": 65600,
+      "since_return": 3.4700315457413247,
       "total_amount": 1242693509600.0,
-      "foreign_net": 24995,
+      "foreign_net": 41914,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": 12791
+        },
         {
           "date": "1209",
           "net": 9990
@@ -1363,28 +1367,24 @@
         {
           "date": "1204",
           "net": 28215
-        },
-        {
-          "date": "1203",
-          "net": -4128
         }
       ],
-      "frgn_streak": 1,
-      "org_net": -31179,
-      "prsn_net": -77182,
-      "scrt_net": -5972,
+      "frgn_streak": 2,
+      "org_net": -59241,
+      "prsn_net": -65679,
+      "scrt_net": -15354,
       "tech": {
-        "current_price": 66900,
-        "rsi": 59.6,
+        "current_price": 65600,
+        "rsi": 54.6,
         "ma20_above": true,
         "ma200_above": true,
-        "ma200_gap_pct": 36.7,
-        "week52_pos": 94.6,
+        "ma200_gap_pct": 33.6,
+        "week52_pos": 91.8,
         "week52_low": 23250,
         "week52_high": 69400,
-        "rs_vs_kospi": 107.7,
-        "atr": 3660,
-        "atr_stop": 59580,
+        "rs_vs_kospi": 113.8,
+        "atr": 3577,
+        "atr_stop": 58446,
         "obv_divergence": null,
         "bb_squeeze": false,
         "vol_annual": 72.5,
@@ -1395,17 +1395,21 @@
     {
       "corp_name": "진성티이씨",
       "date": "2026.10.20",
-      "days_since": 51,
+      "days_since": 52,
       "direction": "매수",
       "prev_ratio": 0.0,
       "curr_ratio": 10.1,
       "qty_change": 2224844.0,
       "price": 9220,
-      "current_price": 8290,
-      "since_return": -10.086767895878525,
+      "current_price": 8150,
+      "since_return": -11.605206073752711,
       "total_amount": 20513061680.0,
-      "foreign_net": -892,
+      "foreign_net": -948,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": -188
+        },
         {
           "date": "1209",
           "net": -63
@@ -1421,28 +1425,24 @@
         {
           "date": "1204",
           "net": -561
-        },
-        {
-          "date": "1203",
-          "net": -132
         }
       ],
-      "frgn_streak": -1,
-      "org_net": -213,
-      "prsn_net": 1104,
-      "scrt_net": -14,
+      "frgn_streak": -2,
+      "org_net": -199,
+      "prsn_net": 1145,
+      "scrt_net": 0,
       "tech": {
-        "current_price": 8290,
-        "rsi": 44.7,
+        "current_price": 8150,
+        "rsi": 38.7,
         "ma20_above": false,
         "ma200_above": false,
-        "ma200_gap_pct": -38.6,
-        "week52_pos": 0.5,
-        "week52_low": 8230,
+        "ma200_gap_pct": -39.5,
+        "week52_pos": 0.0,
+        "week52_low": 8150,
         "week52_high": 20550,
-        "rs_vs_kospi": -88.4,
-        "atr": 418,
-        "atr_stop": 7454,
+        "rs_vs_kospi": -78.0,
+        "atr": 406,
+        "atr_stop": 7338,
         "obv_divergence": null,
         "bb_squeeze": true,
         "vol_annual": 66.5,
@@ -1453,17 +1453,21 @@
     {
       "corp_name": "이수페타시스",
       "date": "2026.10.12",
-      "days_since": 59,
+      "days_since": 60,
       "direction": "매도",
       "prev_ratio": 10.02,
       "curr_ratio": 10.0,
       "qty_change": -17732.0,
       "price": 119900,
-      "current_price": 79700,
-      "since_return": -33.527939949958295,
+      "current_price": 76200,
+      "since_return": -36.44703919933278,
       "total_amount": 2126066800.0,
-      "foreign_net": -7685,
+      "foreign_net": -36013,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": -17711
+        },
         {
           "date": "1209",
           "net": -3418
@@ -1479,31 +1483,27 @@
         {
           "date": "1204",
           "net": -4551
-        },
-        {
-          "date": "1203",
-          "net": 10617
         }
       ],
-      "frgn_streak": -4,
-      "org_net": 20082,
-      "prsn_net": -11925,
-      "scrt_net": 3901,
+      "frgn_streak": -5,
+      "org_net": 24463,
+      "prsn_net": 11615,
+      "scrt_net": 7311,
       "tech": {
-        "current_price": 79700,
-        "rsi": 51.1,
-        "ma20_above": true,
+        "current_price": 76200,
+        "rsi": 47.1,
+        "ma20_above": false,
         "ma200_above": false,
-        "ma200_gap_pct": -25.4,
-        "week52_pos": 20.1,
+        "ma200_gap_pct": -28.6,
+        "week52_pos": 16.6,
         "week52_low": 59200,
         "week52_high": 161400,
-        "rs_vs_kospi": -95.7,
-        "atr": 7934,
-        "atr_stop": 63832,
+        "rs_vs_kospi": -86.6,
+        "atr": 7881,
+        "atr_stop": 60438,
         "obv_divergence": "bullish",
         "bb_squeeze": false,
-        "vol_annual": 100.8,
+        "vol_annual": 100.7,
         "vol_spike_ratio": 1.9
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261012000354"
@@ -1511,17 +1511,21 @@
     {
       "corp_name": "비에이치",
       "date": "2026.10.12",
-      "days_since": 59,
+      "days_since": 60,
       "direction": "매도",
       "prev_ratio": 10.03,
       "curr_ratio": 9.99,
       "qty_change": -14319.0,
       "price": 18990,
-      "current_price": 16360,
-      "since_return": -13.849394418114796,
+      "current_price": 16230,
+      "since_return": -14.533965244865717,
       "total_amount": 271917810.0,
-      "foreign_net": 915,
+      "foreign_net": 271,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": 418
+        },
         {
           "date": "1209",
           "net": 985
@@ -1537,31 +1541,27 @@
         {
           "date": "1204",
           "net": -1212
-        },
-        {
-          "date": "1203",
-          "net": 1062
         }
       ],
-      "frgn_streak": 1,
-      "org_net": -1876,
-      "prsn_net": 950,
-      "scrt_net": -48,
+      "frgn_streak": 2,
+      "org_net": -2032,
+      "prsn_net": 1780,
+      "scrt_net": 22,
       "tech": {
-        "current_price": 16360,
-        "rsi": 52.1,
+        "current_price": 16230,
+        "rsi": 50.3,
         "ma20_above": true,
         "ma200_above": false,
-        "ma200_gap_pct": -23.0,
-        "week52_pos": 12.0,
+        "ma200_gap_pct": -23.5,
+        "week52_pos": 11.5,
         "week52_low": 13100,
         "week52_high": 40200,
-        "rs_vs_kospi": -61.2,
-        "atr": 1099,
-        "atr_stop": 14162,
+        "rs_vs_kospi": -50.2,
+        "atr": 1119,
+        "atr_stop": 13992,
         "obv_divergence": null,
         "bb_squeeze": true,
-        "vol_annual": 90.4,
+        "vol_annual": 90.3,
         "vol_spike_ratio": 1.1
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261012000342"
@@ -1569,17 +1569,21 @@
     {
       "corp_name": "DL이앤씨",
       "date": "2026.10.06",
-      "days_since": 65,
+      "days_since": 66,
       "direction": "매수",
       "prev_ratio": 10.45,
       "curr_ratio": 12.0,
       "qty_change": 667477.0,
       "price": 74200,
-      "current_price": 49800,
-      "since_return": -32.88409703504043,
+      "current_price": 48750,
+      "since_return": -34.299191374663074,
       "total_amount": 49526793400.0,
-      "foreign_net": 5674,
+      "foreign_net": 2364,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": -823
+        },
         {
           "date": "1209",
           "net": 567
@@ -1595,31 +1599,27 @@
         {
           "date": "1204",
           "net": 1849
-        },
-        {
-          "date": "1203",
-          "net": 2487
         }
       ],
-      "frgn_streak": 1,
-      "org_net": -1323,
-      "prsn_net": -4291,
-      "scrt_net": 4373,
+      "frgn_streak": -1,
+      "org_net": 686,
+      "prsn_net": -3106,
+      "scrt_net": 4972,
       "tech": {
-        "current_price": 49800,
-        "rsi": 52.3,
+        "current_price": 48750,
+        "rsi": 46.0,
         "ma20_above": true,
         "ma200_above": false,
-        "ma200_gap_pct": -26.9,
-        "week52_pos": 16.5,
+        "ma200_gap_pct": -28.4,
+        "week52_pos": 14.8,
         "week52_low": 39400,
         "week52_high": 102500,
-        "rs_vs_kospi": -28.9,
-        "atr": 2840,
-        "atr_stop": 44120,
+        "rs_vs_kospi": -18.5,
+        "atr": 2780,
+        "atr_stop": 43190,
         "obv_divergence": "bullish",
         "bb_squeeze": true,
-        "vol_annual": 78.2,
+        "vol_annual": 78.3,
         "vol_spike_ratio": 0.8
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261006000244"
@@ -1627,17 +1627,21 @@
     {
       "corp_name": "IPARK현대산업개발",
       "date": "2026.10.06",
-      "days_since": 65,
+      "days_since": 66,
       "direction": "매수",
       "prev_ratio": 10.129999999999999,
       "curr_ratio": 12.02,
       "qty_change": 1242672.0,
       "price": 21750,
-      "current_price": 25250,
-      "since_return": 16.091954022988507,
+      "current_price": 25150,
+      "since_return": 15.632183908045977,
       "total_amount": 27028116000.0,
-      "foreign_net": 2651,
+      "foreign_net": 1860,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": -388
+        },
         {
           "date": "1209",
           "net": 219
@@ -1653,28 +1657,24 @@
         {
           "date": "1204",
           "net": 717
-        },
-        {
-          "date": "1203",
-          "net": 403
         }
       ],
-      "frgn_streak": 1,
-      "org_net": 470,
-      "prsn_net": -3153,
-      "scrt_net": 987,
+      "frgn_streak": -1,
+      "org_net": 1740,
+      "prsn_net": -3621,
+      "scrt_net": 855,
       "tech": {
-        "current_price": 25250,
-        "rsi": 57.7,
+        "current_price": 25150,
+        "rsi": 54.0,
         "ma20_above": true,
         "ma200_above": true,
-        "ma200_gap_pct": 14.7,
-        "week52_pos": 95.3,
+        "ma200_gap_pct": 14.2,
+        "week52_pos": 94.1,
         "week52_low": 17210,
         "week52_high": 25650,
-        "rs_vs_kospi": -24.8,
-        "atr": 1097,
-        "atr_stop": 23056,
+        "rs_vs_kospi": -12.3,
+        "atr": 1065,
+        "atr_stop": 23020,
         "obv_divergence": null,
         "bb_squeeze": true,
         "vol_annual": 47.7,
@@ -1685,17 +1685,21 @@
     {
       "corp_name": "HD건설기계",
       "date": "2026.10.06",
-      "days_since": 65,
+      "days_since": 66,
       "direction": "매수",
       "prev_ratio": 12.07,
       "curr_ratio": 13.39,
       "qty_change": 574138.0,
       "price": 118500,
-      "current_price": 82900,
-      "since_return": -30.042194092827003,
+      "current_price": 80100,
+      "since_return": -32.40506329113924,
       "total_amount": 68035353000.0,
-      "foreign_net": 3903,
+      "foreign_net": 3946,
       "foreign_daily": [
+        {
+          "date": "1210",
+          "net": 1514
+        },
         {
           "date": "1209",
           "net": -1066
@@ -1711,35 +1715,31 @@
         {
           "date": "1204",
           "net": 1096
-        },
-        {
-          "date": "1203",
-          "net": 1471
         }
       ],
-      "frgn_streak": -2,
-      "org_net": -3710,
-      "prsn_net": -176,
-      "scrt_net": 618,
+      "frgn_streak": 1,
+      "org_net": -1891,
+      "prsn_net": -1696,
+      "scrt_net": -643,
       "tech": {
-        "current_price": 82900,
-        "rsi": 53.5,
+        "current_price": 80100,
+        "rsi": 47.8,
         "ma20_above": false,
         "ma200_above": false,
-        "ma200_gap_pct": -35.9,
-        "week52_pos": 8.1,
+        "ma200_gap_pct": -37.9,
+        "week52_pos": 5.9,
         "week52_low": 72700,
         "week52_high": 198100,
-        "rs_vs_kospi": -65.3,
-        "atr": 5172,
-        "atr_stop": 72556,
+        "rs_vs_kospi": -57.5,
+        "atr": 5117,
+        "atr_stop": 69866,
         "obv_divergence": "bullish",
         "bb_squeeze": false,
-        "vol_annual": 74.3,
+        "vol_annual": 74.4,
         "vol_spike_ratio": 1.4
       },
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261006000238"
     }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }
